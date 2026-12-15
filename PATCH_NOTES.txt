@@ -1,7 +1,0 @@
-Source: /hpcdisk1/xueyb_group/yangnan/software/treeXY-fixed
-Direct validated condensed distances; no DataFrame matrix conversion.
-Requires complete samples; rejects missing/nonfinite/negative distances.
-Preserves UPGMA and output layout; guards rejected multiallelic sites.
-Includes chromosome:position in site-tree failures.
-treeXY.py SHA256 211e6e86bcf4e690f649279af7ec8b5580cf75e26c603d5251e715a4ef91ee36
-treeXY_funcs.py SHA256 1b91f9b2b72020a04e076d59aec25f26b9f61f89acb27ae9a08c0e7ed395d0c2
